@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Interfaccia Utente con Spring</title>
+</head>
+<body>
+    <h2>Inserisci un valore</h2>
+    <form action="/submit" method="post">
+        <input type="text" name="userInput" required>
+        <button type="submit">Invia</button>
+    </form>
+    <p th:if="${response}" th:text="${response}"></p>
+</body>
+</html>
